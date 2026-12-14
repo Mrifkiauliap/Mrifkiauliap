@@ -1,21 +1,6 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Muhammad Rifki Aulia Pratama — Web, AI, and DevOps" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://finora.gentech.my.id"><img src="https://img.shields.io/badge/Finora-Live_App-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Finora live app" /></a>
-  <a href="https://github.com/Mrifkiauliap/finora/releases/tag/v1.4.1"><img src="https://img.shields.io/badge/Finora-v1.4.1-111827?style=for-the-badge&logo=github&logoColor=white" alt="Finora v1.4.1 release" /></a>
-  <a href="https://www.linkedin.com/in/mrifkiauliap"><img src="https://img.shields.io/badge/LinkedIn-mrifkiauliap-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.threads.net/@mrifkiauliap05"><img src="https://img.shields.io/badge/Threads-%40mrifkiauliap05-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
-</p>
-
-# Muhammad Rifki Aulia Pratama
+## Hi, I'm Rifki
 
 Informatics undergraduate at Universitas Samudra, based in Kota Langsa, Aceh. I build practical web applications, AI-assisted finance tools, and self-hosted systems, and I learn by shipping projects and running them in production.
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
 
 ## Featured projects
 
