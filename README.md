@@ -1,38 +1,33 @@
-# Hi, I'm Rifki
+# Muhammad Rifki Aulia Pratama
 
-Computer Science student at Universitas Samudra focused on web development and building practical applications.
+Informatics undergraduate at Universitas Samudra, based in Kota Langsa, Aceh. I build practical web applications, AI-assisted finance tools, and self-hosted systems, and I learn by shipping projects and running them in production.
 
-## Current Focus
-- Web Development
-- Building real-world projects
-- Financial systems and personal finance tools
+## Featured projects
 
-## Tech Stack
-- Frontend: HTML, CSS, JavaScript, Vue, Nuxt
-- Backend: PHP, Laravel, NestJS, MySQL, PostgreSQL, Redis, BullMQ
-- Languages: Python, C++, JavaScript, Golang (Comingsoon)
-- Tools: Git, Linux, VS Code, npm, pnpm, postman, httpie
+- **[Finora](https://github.com/Mrifkiauliap/finora)** — Local-first, offline-first personal finance PWA for Indonesian users, with transactions, budgets, bills, goals, analytics, and encrypted backups. [Live app](https://finora.gentech.my.id) · [Latest release](https://github.com/Mrifkiauliap/finora/releases/tag/v1.4.1)
+- **[FinCore](https://github.com/Mrifkiauliap/fincore)** — AI-native finance assistant that records transactions from WhatsApp text, voice, and receipt images.
+- **[Aurex Finance](https://github.com/Mrifkiauliap/aurex-finance)** — Market-data synchronization service for cryptocurrency and fiat prices, with scheduled aggregation and retention.
+- **[Remindme](https://github.com/Mrifkiauliap/remindme)** — WhatsApp reminder system for university class schedules, files, and group notifications.
+- **[Infografis Gampong Kota Langsa](https://github.com/Mrifkiauliap/infografis-gampong-kota-langsa)** — Web-based village infographic project for Kota Langsa.
+- **[GP Madat Profile](https://github.com/Mrifkiauliap/gpmadat-profile)** — Profile website built with Astro.
 
-## Projects
-- **[Financial-App](https://github.com/Mrifkiauliap/financial-app)**  
-  Personal financial ledger and portfolio tracker
+## What I work with
 
-- **[Finwall](https://github.com/Mrifkiauliap/finwall)**  
-  A multi-tenant personal finance platform with role-based access control and a double-entry-style transaction system built around debit and credit entries, developed as a scalable monorepo application.
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Astro, Tailwind CSS
+- **Backend:** NestJS, Laravel, PHP, Python, Go
+- **Data:** PostgreSQL, MySQL, Redis/Valkey, BullMQ, Drizzle ORM
+- **DevOps:** Docker, Podman, Linux, Tailscale, Cloudflare Tunnel, GitHub Actions
+- **AI/ML:** OCR, XGBoost, SHAP, document understanding
 
-- **[Aurex-Finance](https://github.com/Mrifkiauliap/aurex-finance)**  
-  Aurex is a centralized financial market infrastructure service that provides data and utilities related to currencies, cryptocurrencies, and asset pricing through REST APIs and real-time WebSockets
+## Currently
 
-- **[Remindme](https://github.com/Mrifkiauliap/remindme)**  
-  A reminder application for productivity  
-
-## GitHub Activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mrifkiauliap&theme=github-dark" />
-</p>
+- Building my undergraduate thesis, **SITAMA**: personal expense classification from transaction receipts using textual and numerical features with XGBoost.
+- Maintaining Finora as an open-source, privacy-first finance PWA.
+- Running and hardening self-hosted services on a VPS and a home server.
 
 ## Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-rifki-aulia-pratama-813b64236)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/mrifkiauliap05)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mrifkiauliap05/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mrifkiauliap2105@gmail.com)
+
+- LinkedIn: https://www.linkedin.com/in/mrifkiauliap
+- Instagram: https://www.instagram.com/mrifkiauliap05/
+- Threads: https://www.threads.net/@mrifkiauliap05
+- Email: mrifkiauliap2105@gmail.com
